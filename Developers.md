@@ -3,3 +3,4 @@ This project is maintained by:
 + *Your Name Here* (your.name.here@student.howest.be)
 * *Your Name Here* (your.name.here@student.howest.be)
 + **Your Name Here** (your.name.here@student.howest.be)
+- *Your Name Here* (your.name.here@student.howest.be)
