@@ -1,2 +1,2 @@
 This project is maintained by:
-- pasquinel.paesbrugghe@student.howest.be
+- **Your name here** pasquinel.paesbrugghe@student.howest.be
