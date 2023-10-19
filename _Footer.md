@@ -1,1 +1,1 @@
-&C Howest Graduaat Programmeren
+&copy Howest Graduaat Programmeren
