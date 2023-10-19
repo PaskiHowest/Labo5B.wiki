@@ -7,16 +7,16 @@ project licenceed under ![Apache V2 Lisence](https://www.apache.org/licenses/LIC
 Reach out to our [[developers]](Developers) here.
 Reach out to our [developers](Developers) here.
 ____
-Reach out to our **developers** here.
+Project licensed under the [Apache v2 License|https://www.apache.org/licenses/LICENSE-2.0.txt].
 
-Reach out to our **developers**(Developers) here.
+Project licensed under the **Apache v2 License**(https://www.apache.org/licenses/LICENSE-2.0.txt).
 
-Reach out to our *developers*(Developers) here.
+Project licensed under the *Apache v2 License*(https://www.apache.org/licenses/LICENSE-2.0.txt).
 
-Reach out to our *developers* here.
+Project licensed under the [[Apache v2 License]](https://www.apache.org/licenses/LICENSE-2.0.txt).
 
-Reach out to our [developers] here.
+Project licensed under the *Apache v2 License|https://www.apache.org/licenses/LICENSE-2.0.txt*.
 
-Reach out to our [[developers]](Developers) here.
+Project licensed under the **Apache v2 License|https://www.apache.org/licenses/LICENSE-2.0.txt**.
 
-Reach out to our [developers](Developers) here.
+Project licensed under the [Apache v2 License](https://www.apache.org/licenses/LICENSE-2.0.txt).
