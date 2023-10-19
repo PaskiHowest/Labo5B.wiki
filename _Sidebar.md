@@ -1,8 +1,10 @@
-🏠 *[[Home]]*
+ 
+
+🏠 **[Home]**
 
  
 
-👤 *[[Developers]]*
+👤 **[Developers]**
 
  
 
