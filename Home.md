@@ -7,28 +7,20 @@ project licenceed under ![Apache V2 Lisence](https://www.apache.org/licenses/LIC
 Reach out to our [[developers]](Developers) here.
 Reach out to our [developers](Developers) here.
 ____
+Reach out to our **developers** here.
 
-This project is maintained by:
+Reach out to our **developers**(Developers) here.
 
-* *Your Name Here* (your.name.here@student.howest.be)
+Reach out to our *developers*(Developers) here.
 
-This project is maintained by:
+Reach out to our *developers* here.
 
-- **Your Name Here** (your.name.here@student.howest.be)
+Reach out to our [developers] here.
 
-This project is maintained by:
+Reach out to our [[developers]](Developers) here.
 
-+ *Your Name Here* (your.name.here@student.howest.be)
+Reach out to our [developers](Developers) here.
 
-This project is maintained by:
+Reach out to our [[developers]] here.
 
-* **Your Name Here** (your.name.here@student.howest.be)
-
-This project is maintained by:
-
-+ **Your Name Here** (your.name.here@student.howest.be)
-
-This project is maintained by:
-
-- *Your Name Here* (your.name.here@student.howest.be)
 
